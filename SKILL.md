@@ -14,8 +14,8 @@ Everything needed by this skill lives inside this folder.
 Produce high-quality FRC Java robot code that is:
 
 - correct for WPILib command-based architecture
-- aligned with the local IronPulse coding rules
-- consistent with the local `lib.ironpulse` reusable framework
+- aligned with the bundled coding rules
+- consistent with the bundled `lib.ironpulse` reusable framework
 - simulation-aware when practical
 - immediately useful for new robot projects or ongoing robot code changes
 

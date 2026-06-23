@@ -10,7 +10,7 @@ It is self-contained and does not require external reference folders to be usefu
 
 ## Included references
 
-- `coding-rule.md`: local IronPulse code style and design constraints
+- `coding-rule.md`: bundled FRC Java code style and design constraints
 - `references/architecture-guide.md`: preferred project architecture and layering
 - `references/ironpulse-tooling-guide.md`: summary of reusable local framework tools
 - `references/wpilib-reference-map.md`: where to look inside the local WPILib markdown export
@@ -28,7 +28,7 @@ It is self-contained and does not require external reference folders to be usefu
 The AI should be able to use this folder alone to:
 
 - understand local FRC Java coding rules
-- choose the correct IronPulse abstractions
+- choose the correct reusable abstractions from the bundled framework
 - scaffold new robot code
 - inspect a realistic example robot
 - look up WPILib behavior locally
